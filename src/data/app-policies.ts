@@ -1518,5 +1518,566 @@ export const appPolicies: Record<string, PolicySection[]> = {
         "See also the [General Privacy Notice](/privacy/) that applies to all MasterFabric apps."
       ]
     }
+  ],
+  "com.masterfabric.colorella": [
+    {
+      "title": "About this policy",
+      "paragraphs": [
+        "Colorella — Color Sort Puzzle is a liquid-sorting puzzle for iPhone and iPad. You can play classic levels and daily puzzles offline. This policy explains how MasterFabric Information Technology Inc. handles information when you use the app."
+      ]
+    },
+    {
+      "title": "Information we collect",
+      "paragraphs": [
+        "Colorella saves the following information on your device. It does not send this information to MasterFabric:",
+        "If you email us, we receive your email address and any information you include in the message or attachments."
+      ],
+      "bullets": [
+        "Saved game: Your current level or daily puzzle, tube layout, move history, elapsed time and when you last played.",
+        "Progress and statistics: Unlocked levels, classic and daily puzzle results, completion dates, best move counts and times, total moves, play time, hints used and daily streaks.",
+        "Preferences: Language, appearance, tube style, sound, haptics, reduced motion, color patterns, animation speed, daily puzzle difficulty and whether you completed the introduction."
+      ]
+    },
+    {
+      "title": "How we use information",
+      "bullets": [
+        "Save and resume puzzles, unlock levels, and show your records, statistics and daily streak.",
+        "Apply your preferences and remember whether you have completed the introduction.",
+        "Respond to support and privacy requests using the information you choose to share."
+      ]
+    },
+    {
+      "title": "Third-party services",
+      "paragraphs": [
+        "Apple distributes the app through the App Store and handles device backups if you enable them. Those services are governed by Apple’s privacy policy. If you contact support, your email provider processes the message under its own privacy policy. The app does not use a third-party service to generate daily puzzles."
+      ]
+    },
+    {
+      "title": "Sharing and disclosure",
+      "paragraphs": [
+        "We do not sell personal information or share gameplay data for advertising. We use support correspondence to respond to you and may disclose it where required by law."
+      ]
+    },
+    {
+      "title": "Data retention",
+      "paragraphs": [
+        "Your saves, progress and preferences remain in the app’s local storage. Deleting the app removes its data from the device, while offloading it keeps the data. An existing backup may retain a copy depending on your backup settings. Contact us for information about retention of support correspondence."
+      ]
+    },
+    {
+      "title": "Your choices and rights",
+      "paragraphs": [
+        "Use Reset Progress in the app’s Settings to clear your saved game, level progress, statistics and daily streak without changing your preferences. To remove all local app data, choose Delete App in iOS rather than Offload App. MasterFabric does not hold a server copy of your saves. Depending on applicable law, you may have rights to access, correct or delete personal information you’ve sent us. Contact us at the address below to make a request."
+      ]
+    },
+    {
+      "title": "Security",
+      "paragraphs": [
+        "Colorella stores game data in the app’s iOS storage. No storage or transmission method is completely secure. Please avoid sending sensitive information in support emails."
+      ]
+    },
+    {
+      "title": "Children's privacy",
+      "paragraphs": [
+        "Colorella does not ask for personal information to play. We do not knowingly collect personal information from children through gameplay. Parents or guardians who believe a child has sent us personal information can contact us below."
+      ]
+    },
+    {
+      "title": "Notifications",
+      "paragraphs": [
+        "Colorella does not send push notifications or schedule local notifications."
+      ]
+    },
+    {
+      "title": "No accounts, no tracking, no ads",
+      "paragraphs": [
+        "Colorella does not require an account, track you across apps or websites, or show ads. It does not use third-party analytics or crash reporting and does not offer in-app purchases."
+      ]
+    },
+    {
+      "title": "Changes to this policy",
+      "paragraphs": [
+        "We will update this policy if the app’s privacy practices change. The date at the top shows when the policy was last revised."
+      ]
+    },
+    {
+      "title": "Contact us",
+      "paragraphs": [
+        "MasterFabric Information Technology Inc."
+      ],
+      "bullets": [
+        "Privacy: privacy@masterfabric.co",
+        "App support: support@masterfabric.co",
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye."
+      ]
+    }
+  ],
+  "com.masterfabric.frokiehop": [
+    {
+      "title": "About this policy",
+      "paragraphs": [
+        "This Privacy Policy explains how MasterFabric Information Technology Inc. (\"we\", \"us\") handles information when you use Frokie Hop (the \"App\"). By using the App you agree to the practices described here. If you do not agree, please do not use the App."
+      ]
+    },
+    {
+      "title": "Information we collect",
+      "paragraphs": [
+        "Frokie Hop works fully offline. It keeps your game data on your device and does not send any data to our servers or to third parties. The App handles:",
+        "We do not collect your name, e-mail address, contacts, location, photos, advertising identifier or any other personal information. The App has no accounts and no sign-in."
+      ],
+      "bullets": [
+        "Content — Game progress: best score, coin balance, unlocked cosmetics and equipped outfit, milestones, recent run results, gameplay totals (jumps, pickups, coins earned) and tutorial status (stored on your device)",
+        "Device & usage — Language, sound, music and haptics preferences (stored on your device)"
+      ]
+    },
+    {
+      "title": "How we use information",
+      "paragraphs": [
+        "The data stored on your device is used only to:",
+        "If you contact us for support, we use your message only to respond to you."
+      ],
+      "bullets": [
+        "Save your progress, coins and cosmetics between sessions",
+        "Remember your settings",
+        "Provide and maintain the features of the App"
+      ]
+    },
+    {
+      "title": "Third-party services",
+      "paragraphs": [
+        "Frokie Hop does not include any third-party SDKs, analytics, crash reporting or advertising services."
+      ]
+    },
+    {
+      "title": "Sharing and disclosure",
+      "paragraphs": [
+        "We do not sell your personal information and do not share it with anyone. Since your game data never leaves your device, we have no game data to share."
+      ]
+    },
+    {
+      "title": "Data retention",
+      "paragraphs": [
+        "Game progress and settings live only on your device and are removed when you delete the app. If you e-mail us, we keep the correspondence only as long as needed to answer your request."
+      ]
+    },
+    {
+      "title": "Your choices and rights",
+      "paragraphs": [
+        "Depending on where you live (including under KVKK, GDPR and CCPA) you may request access, correction, deletion or portability of your data, or withdraw consent. Because Frokie Hop stores everything locally, you can delete all of your data at any time by deleting the app.",
+        "You can also write to privacy@masterfabric.co. We reply within 30 days."
+      ]
+    },
+    {
+      "title": "Security",
+      "paragraphs": [
+        "Your game data is kept in the app's protected storage on your device, secured by the operating system. We cannot guarantee absolute security, since no method of storage is completely secure."
+      ]
+    },
+    {
+      "title": "Children's privacy",
+      "paragraphs": [
+        "Frokie Hop is not directed to children under 13. We do not knowingly collect their data. If you believe a child has provided us information, contact privacy@masterfabric.co and we will delete it."
+      ]
+    },
+    {
+      "title": "No tracking, no ads",
+      "paragraphs": [
+        "Frokie Hop does not track you across other apps or websites, does not use advertising identifiers and shows no ads. It declares no tracking in its Apple privacy manifest."
+      ]
+    },
+    {
+      "title": "In-game purchases",
+      "paragraphs": [
+        "Coins in Frokie Hop are earned only by playing and are spent only on in-game cosmetics. The App has no real-money purchases."
+      ]
+    },
+    {
+      "title": "Changes to this policy",
+      "paragraphs": [
+        "We may update this policy. The \"Last updated\" date above shows the latest version, and material changes will be announced in the App or on this page."
+      ]
+    },
+    {
+      "title": "Contact us",
+      "paragraphs": [
+        "MasterFabric Information Technology Inc.",
+        "Email: privacy@masterfabric.co",
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye",
+        "See also the General Privacy Notice (https://www.masterfabric.co/privacy/) that applies to all MasterFabric apps."
+      ]
+    }
+  ],
+  "com.masterfabric.parkella": [
+    {
+      "title": "About this policy",
+      "paragraphs": [
+        "Parkella is an offline sliding-car puzzle for iPhone and iPad. This policy explains how MasterFabric Information Technology Inc. handles information when you use the app."
+      ]
+    },
+    {
+      "title": "Information we collect",
+      "paragraphs": [
+        "Parkella stores the following information in the app’s local storage. It does not send these records to MasterFabric servers.",
+        "If you email us, we receive your email address and whatever you choose to include in your message or attachments."
+      ],
+      "bullets": [
+        "Game progress: Unlocked levels, best move counts and saved puzzle sessions, including the board layout, moves and hints used.",
+        "Settings: Language, sound, haptics and reduced motion preferences."
+      ]
+    },
+    {
+      "title": "How we use information",
+      "bullets": [
+        "Resume a puzzle, show your best move counts and restore your settings.",
+        "Use the information you provide through support to respond to and resolve your request."
+      ]
+    },
+    {
+      "title": "Third-party services",
+      "paragraphs": [
+        "The game integrates no third-party service that receives gameplay data. Apple distributes the app and handles any device backups you enable under Apple’s privacy policy."
+      ]
+    },
+    {
+      "title": "Sharing and disclosure",
+      "paragraphs": [
+        "We do not sell your personal information or share gameplay data for advertising. We use support correspondence to handle your request and may disclose it where required by law."
+      ]
+    },
+    {
+      "title": "Data retention",
+      "paragraphs": [
+        "Game saves and preferences stay in the app’s local storage. Deleting the app removes them from the device; offloading the app keeps its data. A device backup may retain a copy depending on your Apple backup settings. Contact us for information about retention of support correspondence."
+      ]
+    },
+    {
+      "title": "Your choices and rights",
+      "paragraphs": [
+        "To remove your local game data, choose Delete App in iOS rather than Offload App. MasterFabric does not hold a server copy of your saves. Depending on applicable law, you may have rights to access, correct or delete personal information you sent us. Use the email address below to make a request."
+      ]
+    },
+    {
+      "title": "Security",
+      "paragraphs": [
+        "The app stores its game data in storage protected by iOS. No storage or transmission method is completely secure. Please avoid sending sensitive information in a support email."
+      ]
+    },
+    {
+      "title": "Children's privacy",
+      "paragraphs": [
+        "The app does not ask players for personal information to play. We do not knowingly collect personal information from children through gameplay. A parent or guardian who believes a child has sent us personal information can contact us at the email address below."
+      ]
+    },
+    {
+      "title": "Notifications",
+      "paragraphs": [
+        "Parkella does not send push notifications or schedule local notifications."
+      ]
+    },
+    {
+      "title": "No accounts, no tracking, no ads",
+      "paragraphs": [
+        "Parkella does not require an account, track players across apps or websites, or show ads. It does not integrate analytics or third-party crash reporting. It does not request access to the camera, photos, microphone, contacts or location for gameplay."
+      ]
+    },
+    {
+      "title": "Changes to this policy",
+      "paragraphs": [
+        "We will revise this policy if the app’s privacy practices change. The date above shows when the text was last revised."
+      ]
+    },
+    {
+      "title": "Contact us",
+      "paragraphs": [
+        "MasterFabric Information Technology Inc."
+      ],
+      "bullets": [
+        "Email: privacy@masterfabric.co",
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye."
+      ]
+    }
+  ],
+  "com.masterfabric.pipella": [
+    {
+      "title": "About this policy",
+      "paragraphs": [
+        "Pipella is a pipe-rotation puzzle for iPhone and iPad. Its classic levels and daily puzzles can be played offline. This policy explains how MasterFabric Information Technology Inc. handles information when you use the app."
+      ]
+    },
+    {
+      "title": "Information we collect",
+      "paragraphs": [
+        "Pipella stores the following information in the app’s local storage. It does not send these records to MasterFabric servers.",
+        "If you email us, we receive your email address and whatever you choose to include in your message or attachments."
+      ],
+      "bullets": [
+        "Puzzle progress: Saved boards, completed levels and daily puzzle results, including moves, elapsed time, hints, best results and stars.",
+        "Coins and rewards: Coins earned in the game, reward streaks and unlocked or equipped themes, pipe skins, water effects and companions.",
+        "Settings: Language, appearance, sound, haptics and reduced motion preferences."
+      ]
+    },
+    {
+      "title": "How we use information",
+      "bullets": [
+        "Resume puzzles, display statistics and daily results, and retain your coins, rewards and cosmetic selections.",
+        "Use the information you provide through support to respond to and resolve your request."
+      ]
+    },
+    {
+      "title": "Third-party services",
+      "paragraphs": [
+        "Apple distributes the app and handles any device backups you enable under Apple’s privacy policy. The in-game shop uses coins earned while playing. This version offers no real-money purchases. If you choose to open a hosted legal page from the app when one is available, the website receives standard connection information, such as your IP address and the page requested. That request does not include your saves, settings or coin balance."
+      ]
+    },
+    {
+      "title": "Sharing and disclosure",
+      "paragraphs": [
+        "We do not sell your personal information or share gameplay data for advertising. We use support correspondence to handle your request and may disclose it where required by law."
+      ]
+    },
+    {
+      "title": "Data retention",
+      "paragraphs": [
+        "Game saves and preferences stay in the app’s local storage. Deleting the app removes them from the device; offloading the app keeps its data. A device backup may retain a copy depending on your Apple backup settings. Contact us for information about retention of support correspondence."
+      ]
+    },
+    {
+      "title": "Your choices and rights",
+      "paragraphs": [
+        "To remove your local game data, choose Delete App in iOS rather than Offload App. MasterFabric does not hold a server copy of your saves. Depending on applicable law, you may have rights to access, correct or delete personal information you sent us. Use the email address below to make a request."
+      ]
+    },
+    {
+      "title": "Security",
+      "paragraphs": [
+        "The app stores its game data in storage protected by iOS. No storage or transmission method is completely secure. Please avoid sending sensitive information in a support email."
+      ]
+    },
+    {
+      "title": "Children's privacy",
+      "paragraphs": [
+        "The app does not ask players for personal information to play. We do not knowingly collect personal information from children through gameplay. A parent or guardian who believes a child has sent us personal information can contact us at the email address below."
+      ]
+    },
+    {
+      "title": "Notifications",
+      "paragraphs": [
+        "Pipella does not send push notifications or schedule local notifications."
+      ]
+    },
+    {
+      "title": "No accounts, no tracking, no ads",
+      "paragraphs": [
+        "Pipella does not require an account, track players across apps or websites, or show ads. It does not integrate analytics or third-party crash reporting. It does not request access to the camera, photos, microphone, contacts or location for gameplay."
+      ]
+    },
+    {
+      "title": "Changes to this policy",
+      "paragraphs": [
+        "We will revise this policy if the app’s privacy practices change. The date above shows when the text was last revised."
+      ]
+    },
+    {
+      "title": "Contact us",
+      "paragraphs": [
+        "MasterFabric Information Technology Inc."
+      ],
+      "bullets": [
+        "Email: privacy@masterfabric.co",
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye."
+      ]
+    }
+  ],
+  "com.masterfabric.reliquio": [
+    {
+      "title": "About this policy",
+      "paragraphs": [
+        "This Privacy Policy explains how MasterFabric Information Technology Inc. (\"we\", \"us\") handles information when you use Reliquio (the \"App\"). By using the App you agree to the practices described here. If you do not agree, please do not use the App."
+      ]
+    },
+    {
+      "title": "Information we collect",
+      "paragraphs": [
+        "Reliquio does not collect personal information and does not send any data to our servers. The App stores only the following locally on your device:",
+        "All 3D models, artwork, audio, and level assets are bundled with the App. The App does not access your camera, photo library, or personal files."
+      ],
+      "bullets": [
+        "Game data — Your level progress, story chapters, museum keepsakes, daily rewards, and in-game coin balance, stored locally on your device",
+        "Preferences — Settings such as language, music and sound volume, haptics, hints, and reduced motion, stored locally on your device"
+      ]
+    },
+    {
+      "title": "How we use information",
+      "paragraphs": [
+        "The data stored on your device is used only to:"
+      ],
+      "bullets": [
+        "Provide and maintain the features of the App, such as saving your progress, unlocked keepsakes, and settings",
+        "Fix bugs, keep the App secure, and improve performance",
+        "Respond to your support requests",
+        "Comply with legal obligations"
+      ]
+    },
+    {
+      "title": "Third-party services",
+      "paragraphs": [
+        "Reliquio does not use any third-party SDKs, analytics, advertising, or crash reporting services.",
+        "The only external request the App can make is loading this Privacy Policy page over HTTPS if you choose to open it from Settings."
+      ]
+    },
+    {
+      "title": "Sharing and disclosure",
+      "paragraphs": [
+        "We do not sell your personal information and do not use it for third-party advertising. Because the App does not send data off your device, we have no data to share. We would disclose information only when required by law or to protect rights and safety, or in a merger or sale of our business (you would be notified)."
+      ]
+    },
+    {
+      "title": "Data retention",
+      "paragraphs": [
+        "Your game data and preferences stay on your device until you delete the App. We hold no server-side copy of your data."
+      ]
+    },
+    {
+      "title": "Your choices and rights",
+      "paragraphs": [
+        "Depending on where you live (including under KVKK, GDPR, and CCPA) you may request access, correction, deletion, or portability of your data, or withdraw consent. Since all data is stored only on your device, you can remove everything by deleting the App.",
+        "You can also write to privacy@masterfabric.co. We reply within 30 days."
+      ]
+    },
+    {
+      "title": "Security",
+      "paragraphs": [
+        "Your data never leaves your device. We cannot guarantee absolute security, since no method of storage or transmission is completely secure."
+      ]
+    },
+    {
+      "title": "Children's privacy",
+      "paragraphs": [
+        "Reliquio does not knowingly collect personal information from anyone, including children under 13. If you believe a child has provided us information, contact privacy@masterfabric.co and we will delete it."
+      ]
+    },
+    {
+      "title": "Permissions",
+      "paragraphs": [
+        "The App does not ask for camera, photos, location, contacts, microphone, or notifications."
+      ]
+    },
+    {
+      "title": "No accounts, no tracking, no ads",
+      "paragraphs": [
+        "Reliquio has no accounts, analytics, crash reporting, advertising, or real-money in-app purchases, and does not track you. All in-game coins and items are earned and used offline on your device."
+      ]
+    },
+    {
+      "title": "Changes to this policy",
+      "paragraphs": [
+        "We may update this policy. The \"Last updated\" date above shows the latest version, and material changes will be announced in the App or on this page."
+      ]
+    },
+    {
+      "title": "Contact us",
+      "paragraphs": [
+        "MasterFabric Information Technology Inc.",
+        "Email: privacy@masterfabric.co",
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye",
+        "See also the [General Privacy Notice](/privacy/) that applies to all MasterFabric apps."
+      ]
+    }
+  ],
+  "com.masterfabric.slidella": [
+    {
+      "title": "About this policy",
+      "paragraphs": [
+        "This Privacy Policy explains how MasterFabric Information Technology Inc. (\"we\", \"us\") handles information when you use Slidella (the \"App\"). By using the App you agree to the practices described here. If you do not agree, please do not use the App."
+      ]
+    },
+    {
+      "title": "Information we collect",
+      "paragraphs": [
+        "Slidella does not collect personal information and does not send any data to our servers. The App stores only the following on your device:",
+        "The puzzle images are bundled with the App. The App does not access your camera, photo library or files."
+      ],
+      "bullets": [
+        "Game data — Your puzzle progress, completed puzzles and statistics, stored locally on your device",
+        "Preferences — Settings such as appearance, language, sound, haptics, timer and tile numbers, stored locally on your device"
+      ]
+    },
+    {
+      "title": "How we use information",
+      "paragraphs": [
+        "The data stored on your device is used only to:"
+      ],
+      "bullets": [
+        "Provide and maintain the features of the App, such as resuming a puzzle, showing your statistics and remembering your settings",
+        "Fix bugs, keep the App secure and improve performance",
+        "Respond to your support requests",
+        "Comply with legal obligations"
+      ]
+    },
+    {
+      "title": "Third-party services",
+      "paragraphs": [
+        "Slidella does not use any third-party SDKs, analytics, advertising or crash reporting services.",
+        "When you open this Privacy Policy from within the App, the page is loaded from masterfabric.co over a secure connection. Like any website, our web server may process standard technical information (such as your IP address and browser type) to deliver the page. This is not linked to your use of the App."
+      ]
+    },
+    {
+      "title": "Sharing and disclosure",
+      "paragraphs": [
+        "We do not sell your personal information and do not use it for third-party advertising. Because the App does not send data off your device, we have no data to share. We would disclose information only when required by law or to protect rights and safety, or in a merger or sale of our business (you would be notified)."
+      ]
+    },
+    {
+      "title": "Data retention",
+      "paragraphs": [
+        "Your game data and preferences stay on your device until you delete the App. We hold no server-side copy of your data."
+      ]
+    },
+    {
+      "title": "Your choices and rights",
+      "paragraphs": [
+        "Depending on where you live (including under KVKK, GDPR and CCPA) you may request access, correction, deletion or portability of your data, or withdraw consent. Since all data is stored only on your device, you can remove everything by deleting the App.",
+        "You can also write to privacy@masterfabric.co. We reply within 30 days."
+      ]
+    },
+    {
+      "title": "Security",
+      "paragraphs": [
+        "Your data never leaves your device. We cannot guarantee absolute security, since no method of storage or transmission is completely secure."
+      ]
+    },
+    {
+      "title": "Children's privacy",
+      "paragraphs": [
+        "Slidella does not knowingly collect personal information from anyone, including children under 13. If you believe a child has provided us information, contact privacy@masterfabric.co and we will delete it."
+      ]
+    },
+    {
+      "title": "Permissions",
+      "paragraphs": [
+        "The App does not ask for camera, photos, location, contacts, microphone or notifications. Haptic feedback uses the device's built-in haptics and requires no permission."
+      ]
+    },
+    {
+      "title": "No accounts, no tracking, no ads",
+      "paragraphs": [
+        "Slidella has no accounts, analytics, crash reporting, advertising or in-app purchases, and does not track you. It declares no tracking and no data collection in its Apple privacy manifest."
+      ]
+    },
+    {
+      "title": "Changes to this policy",
+      "paragraphs": [
+        "We may update this policy. The \"Last updated\" date above shows the latest version, and material changes will be announced in the App or on this page."
+      ]
+    },
+    {
+      "title": "Contact us",
+      "paragraphs": [
+        "MasterFabric Information Technology Inc.",
+        "Email: privacy@masterfabric.co",
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye",
+        "See also the [General Privacy Notice](/privacy/) that applies to all MasterFabric apps."
+      ]
+    }
   ]
 }

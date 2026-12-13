@@ -56,6 +56,7 @@ export default function AppPrivacyPage({ params }: Params) {
             <h2>{`${i + 1}. ${s.title}`}</h2>
             {s.paragraphs?.map((p) => <p key={p}>{p}</p>)}
             {s.bullets && <ul>{s.bullets.map((b) => <li key={b}>{linkify(b)}</li>)}</ul>}
+            {s.closing?.map((p) => <p key={p}>{p}</p>)}
           </section>
         ))}
         <p>

@@ -1,6 +1,7 @@
 import { AppConfig, DEFAULT_OPERATOR } from '@/data/apps'
 
-export type PolicySection = { title: string; paragraphs?: string[]; bullets?: string[] }
+/** `paragraphs` render before `bullets`; `closing` paragraphs render after the bullet list. */
+export type PolicySection = { title: string; paragraphs?: string[]; bullets?: string[]; closing?: string[] }
 
 const list = (items?: string[]) => (items && items.length ? items : undefined)
 

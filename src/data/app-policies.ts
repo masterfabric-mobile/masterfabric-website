@@ -114,8 +114,7 @@ export const appPolicies: Record<string, PolicySection[]> = {
       "paragraphs": [
         "MasterFabric Information Technology Inc.",
         "Email: privacy@masterfabric.co",
-        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye",
-        "See also the [General Privacy Notice](/privacy/) that applies to all MasterFabric apps."
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye"
       ]
     }
   ],
@@ -155,12 +154,14 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Third-party services",
       "paragraphs": [
-        "The App uses the following providers. They process data under their own privacy policies:",
-        "The App includes the Google Mobile Ads (AdMob) SDK for one optional feature: you can choose to watch a rewarded video ad to refill energy. When an ad is requested or shown, Google may collect device and usage data such as your IP address, device model and OS, app version, ad interactions and, on iOS, the advertising identifier (IDFA) only if you allow tracking. The App does not show an App Tracking Transparency prompt, so the IDFA is not shared. Energy is granted only after Google confirms you earned the reward. Other ad placements (interstitials and other rewarded slots) are local stubs that send no data. The App has no Firebase, analytics or crash-reporting SDK active; game-balance settings come from a file bundled with the App."
+        "The App uses the following providers. They process data under their own privacy policies:"
       ],
       "bullets": [
         "Google AdMob (Google LLC) — Serves optional rewarded video ads for energy and measures ad delivery and fraud. Privacy policy: https://policies.google.com/privacy · How Google uses data from partner apps: https://policies.google.com/technologies/partner-sites",
         "Apple App Store — Processes in-app purchases (Remove Ads and coin packs) and restore requests. We never see your payment details. Privacy policy: https://www.apple.com/legal/privacy/"
+      ],
+      "closing": [
+        "The App includes the Google Mobile Ads (AdMob) SDK for one optional feature: you can choose to watch a rewarded video ad to refill energy. When an ad is requested or shown, Google may collect device and usage data such as your IP address, device model and OS, app version, ad interactions and, on iOS, the advertising identifier (IDFA) only if you allow tracking. The App does not show an App Tracking Transparency prompt, so the IDFA is not shared. Energy is granted only after Google confirms you earned the reward. Other ad placements (interstitials and other rewarded slots) are local stubs that send no data. The App has no Firebase, analytics or crash-reporting SDK active; game-balance settings come from a file bundled with the App."
       ]
     },
     {
@@ -303,8 +304,7 @@ export const appPolicies: Record<string, PolicySection[]> = {
       "paragraphs": [
         "MasterFabric Information Technology Inc.",
         "Email: privacy@masterfabric.co",
-        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye",
-        "See also the [General Privacy Notice](/privacy/) that applies to all MasterFabric apps."
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye"
       ]
     }
   ],
@@ -342,11 +342,13 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Third-party services",
       "paragraphs": [
-        "The App uses the following providers. They process data under their own privacy policies:",
-        "The current version does not include advertising, analytics or crash-reporting SDKs. In-app analytics and rewarded-ad hooks are local stubs: they write only to the device log and do not send data off your device."
+        "The App uses the following providers. They process data under their own privacy policies:"
       ],
       "bullets": [
         "Apple App Store — Processes in-app purchases (gem packs, a starter pack and a no-ads product) and restore requests. We never see your payment details. Privacy policy: https://www.apple.com/legal/privacy/"
+      ],
+      "closing": [
+        "The current version does not include advertising, analytics or crash-reporting SDKs. In-app analytics and rewarded-ad hooks are local stubs: they write only to the device log and do not send data off your device."
       ]
     },
     {
@@ -418,8 +420,7 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Information we collect",
       "paragraphs": [
-        "Flex is an account-based fitness app. The App handles:",
-        "Flex does not currently include an advertising, analytics or crash-reporting SDK. Privacy toggles for analytics and Health Connect are stored as preferences; the current version does not send analytics and does not read Apple Health or Health Connect."
+        "Flex is an account-based fitness app. The App handles:"
       ],
       "bullets": [
         "Account — Name, username, e-mail, date of birth, sign-in method (e-mail and password, Google or Sign in with Apple) and a unique account identifier",
@@ -432,6 +433,9 @@ export const appPolicies: Record<string, PolicySection[]> = {
         "Content — Notification and privacy preferences you set in the App",
         "Device & usage — App Check tokens used to confirm that requests come from the genuine App",
         "Device & usage — Optional barcode lookups: the barcode is sent to Open Food Facts to retrieve product nutrition, which you may then save as a meal"
+      ],
+      "closing": [
+        "Flex does not currently include an advertising, analytics or crash-reporting SDK. Privacy toggles for analytics and Health Connect are stored as preferences; the current version does not send analytics and does not read Apple Health or Health Connect."
       ]
     },
     {
@@ -450,8 +454,7 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Third-party services",
       "paragraphs": [
-        "The App uses the following providers. They process data under their own privacy policies:",
-        "On-device AI models (GGUF files) may download from our Firebase Storage after you sign in, when the device has enough memory and storage. You can also use a local rule-based engine without sending a coach turn to Gemini."
+        "The App uses the following providers. They process data under their own privacy policies:"
       ],
       "bullets": [
         "Firebase (Google) — Authentication, Firestore database, Cloud Storage (profile photos and on-device AI model files), Cloud Functions and App Check. Privacy policy: https://policies.google.com/privacy",
@@ -460,6 +463,9 @@ export const appPolicies: Record<string, PolicySection[]> = {
         "Sign in with Apple — Optional sign-in. Privacy policy: https://www.apple.com/legal/privacy/",
         "Open Food Facts — Optional barcode product lookup at world.openfoodfacts.org. Privacy policy: https://world.openfoodfacts.org/privacy",
         "Apple or Google speech recognition — Used only if you grant microphone and speech-recognition permission to dictate a question or a meal. The App does not keep the recording. This may be processed by the operating system or its provider, and is not guaranteed to stay on the device."
+      ],
+      "closing": [
+        "On-device AI models (GGUF files) may download from our Firebase Storage after you sign in, when the device has enough memory and storage. You can also use a local rule-based engine without sending a coach turn to Gemini."
       ]
     },
     {
@@ -541,8 +547,7 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Information we collect",
       "paragraphs": [
-        "Foxie is an account-based study app for students, teachers and parents. The App handles:",
-        "The App does not knowingly collect health or biometric data. Reminders are scheduled as local notifications on your device."
+        "Foxie is an account-based study app for students, teachers and parents. The App handles:"
       ],
       "bullets": [
         "Account — The name and e-mail address you provide, your sign-in method (e-mail and password, Google or Sign in with Apple), and a unique account identifier",
@@ -554,6 +559,9 @@ export const appPolicies: Record<string, PolicySection[]> = {
         "Content — Messages and drafts you exchange with the Foxie assistant, if you use it",
         "Device & usage — Crash reports in production builds (device and diagnostic data). We do not send your name, e-mail or account identifier with those reports",
         "Device & usage — App Check tokens used to confirm that requests come from the genuine App"
+      ],
+      "closing": [
+        "The App does not knowingly collect health or biometric data. Reminders are scheduled as local notifications on your device."
       ]
     },
     {
@@ -660,13 +668,15 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Information we collect",
       "paragraphs": [
-        "Hole Rush Plus keeps your game data on your device. The App handles:",
-        "The current release is built without a Firebase configuration file, so the App runs fully offline and does not create an identifier or send progress off your device."
+        "Hole Rush Plus keeps your game data on your device. The App handles:"
       ],
       "bullets": [
         "Content — Game progress: coins, level, best score, upgrades, rims, trails, missions and daily-reward status (stored on your device)",
         "Content — Settings: language, sound, music and vibration (stored on your device)",
         "Device & usage — When the Firebase configuration is enabled: an anonymous user identifier, and the coins, level and upgrade ranks needed to sync progress; device and network information used by Firebase to deliver game-balance settings (Remote Config)"
+      ],
+      "closing": [
+        "The current release is built without a Firebase configuration file, so the App runs fully offline and does not create an identifier or send progress off your device."
       ]
     },
     {
@@ -685,11 +695,13 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Third-party services",
       "paragraphs": [
-        "When the Firebase configuration is enabled, the App uses the following providers. They process data under their own privacy policies:",
-        "The current version has no advertising or in-app purchases, and no analytics or crash-reporting SDK beyond the optional Firebase services above."
+        "When the Firebase configuration is enabled, the App uses the following providers. They process data under their own privacy policies:"
       ],
       "bullets": [
         "Firebase (Google) — Optional anonymous authentication, Firestore progress sync (`players/{id}`) and Remote Config for game-balance settings. The App also works fully offline without this configuration. Privacy policy: https://policies.google.com/privacy"
+      ],
+      "closing": [
+        "The current version has no advertising or in-app purchases, and no analytics or crash-reporting SDK beyond the optional Firebase services above."
       ]
     },
     {
@@ -754,14 +766,16 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Information we collect",
       "paragraphs": [
-        "MF Studio keeps your projects on your Mac and does not send them to our servers. The App handles:",
-        "The App has no account and does not upload your recordings or projects to us."
+        "MF Studio keeps your projects on your Mac and does not send them to our servers. The App handles:"
       ],
       "bullets": [
         "Content — Recording and editing projects you create (video, audio, captions, style templates and related project files), stored in the location you choose or in the App's Application Support folder on your Mac",
         "Content — Language and editor preferences (stored on your Mac)",
         "Content — Optional captions you generate locally with a whisper.cpp executable and model you select; this runs offline on your Mac",
         "Content — Screen, window or region recordings, microphone audio and camera or capture-device video, only when you choose those sources and grant permission"
+      ],
+      "closing": [
+        "The App has no account and does not upload your recordings or projects to us."
       ]
     },
     {
@@ -929,8 +943,7 @@ export const appPolicies: Record<string, PolicySection[]> = {
       "paragraphs": [
         "MasterFabric Information Technology Inc.",
         "Email: privacy@masterfabric.co",
-        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye",
-        "See also the [General Privacy Notice](/privacy/) that applies to all MasterFabric apps."
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye"
       ]
     }
   ],
@@ -1339,12 +1352,14 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Information we collect",
       "paragraphs": [
-        "Puzzella does not collect personal information and does not send any data to our servers. The App stores only the following on your device:",
-        "The puzzle images are bundled with the App. The App does not access your camera, photo library or files."
+        "Puzzella does not collect personal information and does not send any data to our servers. The App stores only the following on your device:"
       ],
       "bullets": [
         "Game data — Your puzzle progress, stored locally on your device",
         "Preferences — Settings such as board theme, sound, haptics, timer and piece rotation, stored locally on your device"
+      ],
+      "closing": [
+        "The puzzle images are bundled with the App. The App does not access your camera, photo library or files."
       ]
     },
     {
@@ -1419,8 +1434,7 @@ export const appPolicies: Record<string, PolicySection[]> = {
       "paragraphs": [
         "MasterFabric Information Technology Inc.",
         "Email: privacy@masterfabric.co",
-        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye",
-        "See also the [General Privacy Notice](/privacy/) that applies to all MasterFabric apps."
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye"
       ]
     }
   ],
@@ -1434,13 +1448,15 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Information we collect",
       "paragraphs": [
-        "Squad Rush keeps your game data on your device. When Firebase sign-in succeeds, selected progress and settings are also synced to Google's servers. The App handles:",
-        "Stars and tutorial-hint completion stay only on your device and are not sent to Firebase. If sign-in fails or the splash load times out (about four seconds), the App continues offline from a local cache or the bundled configuration and does not create an identifier or send progress off your device."
+        "Squad Rush keeps your game data on your device. When Firebase sign-in succeeds, selected progress and settings are also synced to Google's servers. The App handles:"
       ],
       "bullets": [
         "Content — Game progress stored on your device: unlocked level, stars, coins, gems, XP, upgrades (starting squad, fire rate, damage), weapons (equipped, owned and ranks), tutorial hints, and mission progress (daily, weekly and achievement progress, claimed rewards, login days and streak, boosters and skins)",
         "Content — Settings stored on your device: language, sound, music and volume, haptics, graphics quality, a 30 FPS option, aim sensitivity and your chosen app icon",
         "Device & usage — When Firebase sign-in succeeds: an anonymous user identifier; the settings, language, app icon, level, coins, gems, XP, upgrades, weapons and mission progress needed to sync to `players/{uid}`; and device and network information used by Firebase to deliver game-balance and mission settings (Remote Config) and a public game-config document (`config/game`)"
+      ],
+      "closing": [
+        "Stars and tutorial-hint completion stay only on your device and are not sent to Firebase. If sign-in fails or the splash load times out (about four seconds), the App continues offline from a local cache or the bundled configuration and does not create an identifier or send progress off your device."
       ]
     },
     {
@@ -1459,11 +1475,13 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Third-party services",
       "paragraphs": [
-        "The App uses the following providers. They process data under their own privacy policies:",
-        "The current version has no advertising or in-app purchases, and no analytics or crash-reporting SDK beyond the Firebase services above."
+        "The App uses the following providers. They process data under their own privacy policies:"
       ],
       "bullets": [
         "Firebase (Google) — Anonymous authentication, Firestore progress sync (`players/{uid}`), Remote Config for game-balance and mission settings, and a public read-only game config (`config/game`). The App also works fully offline if this connection fails. Privacy policy: https://policies.google.com/privacy"
+      ],
+      "closing": [
+        "The current version has no advertising or in-app purchases, and no analytics or crash-reporting SDK beyond the Firebase services above."
       ]
     },
     {
@@ -1514,8 +1532,7 @@ export const appPolicies: Record<string, PolicySection[]> = {
       "paragraphs": [
         "MasterFabric Information Technology Inc.",
         "Email: privacy@masterfabric.co",
-        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye",
-        "See also the [General Privacy Notice](/privacy/) that applies to all MasterFabric apps."
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye"
       ]
     }
   ],
@@ -1529,13 +1546,15 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Information we collect",
       "paragraphs": [
-        "Colorella saves the following information on your device. It does not send this information to MasterFabric:",
-        "If you email us, we receive your email address and any information you include in the message or attachments."
+        "Colorella saves the following information on your device. It does not send this information to MasterFabric:"
       ],
       "bullets": [
         "Saved game: Your current level or daily puzzle, tube layout, move history, elapsed time and when you last played.",
         "Progress and statistics: Unlocked levels, classic and daily puzzle results, completion dates, best move counts and times, total moves, play time, hints used and daily streaks.",
         "Preferences: Language, appearance, tube style, sound, haptics, reduced motion, color patterns, animation speed, daily puzzle difficulty and whether you completed the introduction."
+      ],
+      "closing": [
+        "If you email us, we receive your email address and any information you include in the message or attachments."
       ]
     },
     {
@@ -1622,24 +1641,28 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Information we collect",
       "paragraphs": [
-        "Frokie Hop works fully offline. It keeps your game data on your device and does not send any data to our servers or to third parties. The App handles:",
-        "We do not collect your name, e-mail address, contacts, location, photos, advertising identifier or any other personal information. The App has no accounts and no sign-in."
+        "Frokie Hop works fully offline. It keeps your game data on your device and does not send any data to our servers or to third parties. The App handles:"
       ],
       "bullets": [
         "Content — Game progress: best score, coin balance, unlocked cosmetics and equipped outfit, milestones, recent run results, gameplay totals (jumps, pickups, coins earned) and tutorial status (stored on your device)",
         "Device & usage — Language, sound, music and haptics preferences (stored on your device)"
+      ],
+      "closing": [
+        "We do not collect your name, e-mail address, contacts, location, photos, advertising identifier or any other personal information. The App has no accounts and no sign-in."
       ]
     },
     {
       "title": "How we use information",
       "paragraphs": [
-        "The data stored on your device is used only to:",
-        "If you contact us for support, we use your message only to respond to you."
+        "The data stored on your device is used only to:"
       ],
       "bullets": [
         "Save your progress, coins and cosmetics between sessions",
         "Remember your settings",
         "Provide and maintain the features of the App"
+      ],
+      "closing": [
+        "If you contact us for support, we use your message only to respond to you."
       ]
     },
     {
@@ -1717,12 +1740,14 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Information we collect",
       "paragraphs": [
-        "Parkella stores the following information in the app’s local storage. It does not send these records to MasterFabric servers.",
-        "If you email us, we receive your email address and whatever you choose to include in your message or attachments."
+        "Parkella stores the following information in the app’s local storage. It does not send these records to MasterFabric servers."
       ],
       "bullets": [
         "Game progress: Unlocked levels, best move counts and saved puzzle sessions, including the board layout, moves and hints used.",
         "Settings: Language, sound, haptics and reduced motion preferences."
+      ],
+      "closing": [
+        "If you email us, we receive your email address and whatever you choose to include in your message or attachments."
       ]
     },
     {
@@ -1807,13 +1832,15 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Information we collect",
       "paragraphs": [
-        "Pipella stores the following information in the app’s local storage. It does not send these records to MasterFabric servers.",
-        "If you email us, we receive your email address and whatever you choose to include in your message or attachments."
+        "Pipella stores the following information in the app’s local storage. It does not send these records to MasterFabric servers."
       ],
       "bullets": [
         "Puzzle progress: Saved boards, completed levels and daily puzzle results, including moves, elapsed time, hints, best results and stars.",
         "Coins and rewards: Coins earned in the game, reward streaks and unlocked or equipped themes, pipe skins, water effects and companions.",
         "Settings: Language, appearance, sound, haptics and reduced motion preferences."
+      ],
+      "closing": [
+        "If you email us, we receive your email address and whatever you choose to include in your message or attachments."
       ]
     },
     {
@@ -1898,12 +1925,14 @@ export const appPolicies: Record<string, PolicySection[]> = {
     {
       "title": "Information we collect",
       "paragraphs": [
-        "Reliquio does not collect personal information and does not send any data to our servers. The App stores only the following locally on your device:",
-        "All 3D models, artwork, audio, and level assets are bundled with the App. The App does not access your camera, photo library, or personal files."
+        "Reliquio does not collect personal information and does not send any data to our servers. The App stores only the following locally on your device:"
       ],
       "bullets": [
         "Game data — Your level progress, story chapters, museum keepsakes, daily rewards, and in-game coin balance, stored locally on your device",
         "Preferences — Settings such as language, music and sound volume, haptics, hints, and reduced motion, stored locally on your device"
+      ],
+      "closing": [
+        "All 3D models, artwork, audio, and level assets are bundled with the App. The App does not access your camera, photo library, or personal files."
       ]
     },
     {
@@ -1979,8 +2008,7 @@ export const appPolicies: Record<string, PolicySection[]> = {
       "paragraphs": [
         "MasterFabric Information Technology Inc.",
         "Email: privacy@masterfabric.co",
-        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye",
-        "See also the [General Privacy Notice](/privacy/) that applies to all MasterFabric apps."
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye"
       ]
     }
   ],
@@ -2075,8 +2103,393 @@ export const appPolicies: Record<string, PolicySection[]> = {
       "paragraphs": [
         "MasterFabric Information Technology Inc.",
         "Email: privacy@masterfabric.co",
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye"
+      ]
+    }
+  ],
+  "com.masterfabric.mossveil": [
+    {
+      "title": "About this policy",
+      "paragraphs": [
+        "This Privacy Policy explains how MasterFabric Information Technology Inc. (\"MasterFabric\", \"we\", \"us\", or \"our\") handles information when you use Mossveil (the \"App\").",
+        "Mossveil is a story-driven exploration and platform adventure game. It works offline, does not require an account, and stores your game progress and preferences locally on your device.",
+        "MasterFabric Information Technology Inc. is the controller of personal information that you provide directly to us, such as when contacting us for support."
+      ]
+    },
+    {
+      "title": "Information handled by the App",
+      "paragraphs": [
+        "Mossveil does not automatically collect personal information or transmit your game data to MasterFabric servers.",
+        "The App stores the following information locally on your device:"
+      ],
+      "bullets": [
+        "Game progress: Completed levels, checkpoints, chapter and story progression, puzzle states, collected spores, discoveries, relics, journal entries, achievements, and level records.",
+        "Preferences: Language, audio, graphics, accessibility, touch controls, haptics, and other gameplay settings.",
+        "Appearance selections: Selected character cosmetics and related customization preferences.",
+        "Local diagnostics: When performance recording is enabled, technical information such as frame timing, memory usage, operating system, graphics hardware, rendering configuration, and App version may be saved locally. These reports are not automatically uploaded."
+      ],
+      "closing": [
+        "The App does not request your name, email address, precise location, contacts, photos, microphone recordings, or advertising identifier.",
+        "If you contact us, we receive the information you choose to provide, such as your email address, message, screenshots, or diagnostic reports."
+      ]
+    },
+    {
+      "title": "How we use information",
+      "paragraphs": [
+        "Information stored on your device is used to:"
+      ],
+      "bullets": [
+        "Save and restore your journey.",
+        "Remember your preferences and appearance selections.",
+        "Provide gameplay, journal, discovery, and achievement features.",
+        "Support local performance diagnostics when enabled."
+      ],
+      "closing": [
+        "If you contact us, we use the information you provide to respond to your request, investigate reported issues, and meet applicable legal obligations.",
+        "We do not use your game progress or support correspondence for advertising or profiling."
+      ]
+    },
+    {
+      "title": "Accounts, analytics, advertising, and purchases",
+      "paragraphs": [
+        "Mossveil does not require registration or sign-in.",
+        "The current version does not include third-party analytics, advertising, or crash-reporting services. It does not use advertising identifiers or track you across other apps or websites.",
+        "The current version does not process real-money in-app purchases. In-game spores, collectibles, and cosmetic selections are handled locally and do not require payment information."
+      ]
+    },
+    {
+      "title": "Third-party services and external links",
+      "paragraphs": [
+        "Mossveil does not operate a backend service for uploading or synchronizing your game progress.",
+        "Your operating system or app store may independently process information related to downloading the App, platform diagnostics, or device backups according to your settings and its own privacy policy. MasterFabric does not receive access to your personal device backups through Mossveil.",
+        "If you visit our website or contact us through an external service, that website or service may process technical information under its applicable privacy policy."
+      ]
+    },
+    {
+      "title": "Sharing and disclosure",
+      "paragraphs": [
+        "We do not sell or rent personal information or share it for targeted advertising.",
+        "Because Mossveil does not transmit your locally stored game data to us, we do not hold a server-side copy to share.",
+        "Information you voluntarily provide when contacting us may be processed by service providers supporting our communications, where necessary to respond to you. We may also disclose that information where required by law or necessary to establish, exercise, or defend legal claims."
+      ]
+    },
+    {
+      "title": "Data retention and deletion",
+      "paragraphs": [
+        "Your game progress, preferences, customization data, and any locally generated diagnostic files remain on your device until removed.",
+        "Starting a New Journey resets journey progress but preserves settings, appearance selections, and locally stored entitlement records. It is not a complete deletion of all App data.",
+        "To remove all local App data, use your operating system's option to delete the App and its associated data, or clear its application data where supported. Offloading or archiving the App may preserve its data. Copies included in device backups must be managed separately through your backup settings.",
+        "We retain support correspondence only for as long as reasonably necessary to resolve your request and meet applicable legal requirements."
+      ]
+    },
+    {
+      "title": "Legal bases for processing",
+      "paragraphs": [
+        "Where applicable under the Turkish Personal Data Protection Law No. 6698 (\"KVKK\"), the EU GDPR, or the UK GDPR, we process personal information you provide directly to us on the basis of:"
+      ],
+      "bullets": [
+        "Our legitimate interests in responding to enquiries and resolving technical issues.",
+        "Performance of a contract, where processing is necessary to provide requested support.",
+        "Compliance with legal obligations.",
+        "Your consent, where legally required."
+      ],
+      "closing": [
+        "Where processing relies on consent, you may withdraw it at any time without affecting the lawfulness of earlier processing."
+      ]
+    },
+    {
+      "title": "International processing",
+      "paragraphs": [
+        "Your locally stored game data is not transferred to MasterFabric servers.",
+        "If you contact us, your correspondence may be processed in Türkiye or in other countries where our communication service providers operate. Where applicable law requires safeguards for an international transfer, we will use the appropriate lawful transfer mechanism."
+      ]
+    },
+    {
+      "title": "Your choices and rights",
+      "paragraphs": [
+        "Depending on your location and applicable law, you may have the right to:"
+      ],
+      "bullets": [
+        "Learn whether we process your personal information and request access to it.",
+        "Request correction or deletion.",
+        "Request restriction of processing or object to processing.",
+        "Receive a portable copy of eligible information.",
+        "Withdraw consent where processing is based on consent.",
+        "Lodge a complaint with the Turkish Personal Data Protection Authority or another competent supervisory authority."
+      ],
+      "closing": [
+        "To make a request, email privacy@masterfabric.co and identify Mossveil in your message. We respond within the period required by applicable law, generally within 30 days.",
+        "We cannot remotely access, retrieve, or delete game data stored only on your device."
+      ]
+    },
+    {
+      "title": "Security",
+      "paragraphs": [
+        "Mossveil stores local data within the storage location assigned to the App by your operating system. Its protection also depends on your device security and backup settings.",
+        "We apply reasonable safeguards to personal information provided directly to us. No method of electronic storage or communication can guarantee absolute security."
+      ]
+    },
+    {
+      "title": "Children's privacy",
+      "paragraphs": [
+        "Mossveil is not directed to children under 13. The App does not knowingly collect personal information from children.",
+        "If you believe a child has provided personal information directly to us, contact privacy@masterfabric.co so that we can investigate and delete it where required."
+      ]
+    },
+    {
+      "title": "Device permissions",
+      "paragraphs": [
+        "Mossveil does not request access to your camera, photo library, microphone, contacts, precise location, or push notifications.",
+        "Saving game progress and preferences uses the App's local storage and does not require access to your personal files."
+      ]
+    },
+    {
+      "title": "Changes to this policy",
+      "paragraphs": [
+        "We may update this Privacy Policy to reflect changes to the App or our information practices. The \"Last updated\" date identifies the latest revision.",
+        "Material changes will be communicated through the App or the page where this policy is published, as appropriate. Any new processing that legally requires consent will begin only after the required consent has been obtained."
+      ]
+    },
+    {
+      "title": "Contact us",
+      "paragraphs": [
+        "MasterFabric Information Technology Inc.",
+        "Email: privacy@masterfabric.co",
         "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye",
-        "See also the [General Privacy Notice](/privacy/) that applies to all MasterFabric apps."
+        "This policy should be read alongside the MasterFabric General Privacy Notice. If the notices differ regarding Mossveil's specific information practices, this App-specific policy prevails."
+      ]
+    }
+  ],
+  "com.masterfabric.mixella": [
+    {
+      "title": "About this policy",
+      "paragraphs": [
+        "This Privacy Policy explains how MasterFabric Information Technology Inc. (\"MasterFabric,\" \"we,\" \"us,\" or \"our\") handles information when you use Mixella (the \"App\").",
+        "Mixella's Classic levels, Free Mix Studio, and Daily Color challenges work offline. No account or internet connection is required to play."
+      ]
+    },
+    {
+      "title": "Information stored on your device",
+      "paragraphs": [
+        "Mixella stores the following information in the App's local storage:"
+      ],
+      "bullets": [
+        "Saved sessions: Your current game mode, level, selected pigments, paint mixture, brush actions, undo history, hints used, results, and last-played time.",
+        "Progress and statistics: Unlocked levels, best scores, stars, play time, pigment usage, and other gameplay statistics.",
+        "Daily Color history: Challenge dates and best scores, used to display daily results and calculate streaks.",
+        "Studio favorites: Color mixtures and pigment recipes you choose to save.",
+        "Preferences: Language, appearance, sound, music, haptics, reduced motion, and brush intensity settings."
+      ],
+      "closing": [
+        "This information is processed on your device and is not transmitted to MasterFabric. Daily Color challenges are generated locally using your device's date and time zone. They do not require access to your calendar events or location.",
+        "If you contact us by email, we receive your email address and any information you include in your message or attachments."
+      ]
+    },
+    {
+      "title": "How information is used",
+      "paragraphs": [
+        "Information stored on your device is used to:"
+      ],
+      "bullets": [
+        "Save and resume your game.",
+        "Remember unlocked levels and display scores, statistics, and daily streaks.",
+        "Save and display your favorite color mixtures.",
+        "Apply your preferences."
+      ],
+      "closing": [
+        "Information you voluntarily send to us is used to respond to support or privacy requests and meet applicable legal obligations."
+      ]
+    },
+    {
+      "title": "Third-party services",
+      "paragraphs": [
+        "Mixella does not integrate third-party advertising, analytics, tracking, or crash-reporting SDKs.",
+        "Apple distributes the App through the App Store. Depending on your device settings, App data may also be included in device backups managed by Apple or stored on your computer. These services are governed by their respective privacy policies, including Apple's Privacy Policy.",
+        "Mixella does not operate its own cloud backup or synchronization service. MasterFabric does not receive a copy of your saved game through device backups.",
+        "If you contact us by email, email service providers process the correspondence as part of delivering and storing your message."
+      ]
+    },
+    {
+      "title": "Sharing and disclosure",
+      "paragraphs": [
+        "We do not sell personal information or share gameplay data for advertising.",
+        "Because Mixella does not transmit your local game data to us, we cannot access or disclose those records.",
+        "We may share support correspondence with service providers assisting us in handling your request, or disclose it when required by applicable law."
+      ]
+    },
+    {
+      "title": "Data retention",
+      "paragraphs": [
+        "Saved sessions, progress, daily results, favorites, and preferences remain in the App's local storage until removed.",
+        "Deleting the App removes its local data from the device. Offloading the App preserves its documents and data. Existing device backups may retain copies according to your backup settings.",
+        "We retain support and privacy correspondence only for as long as reasonably necessary to handle your request and satisfy applicable legal obligations."
+      ]
+    },
+    {
+      "title": "Your choices and rights",
+      "paragraphs": [
+        "You can change your preferences in the App's Settings and delete individual saved colors from your favorites.",
+        "To remove all local Mixella data, use Delete App in iOS or iPadOS rather than Offload App. Copies contained in device backups must be managed separately through your backup settings.",
+        "MasterFabric does not hold a server copy of your gameplay records and cannot retrieve or delete them remotely.",
+        "Depending on applicable law, you may have rights to request access to, correction of, or deletion of personal information you have sent us, and other rights concerning its processing. To make a request, email privacy@masterfabric.co and identify Mixella in your message. We will respond within the period required by applicable law."
+      ]
+    },
+    {
+      "title": "Security",
+      "paragraphs": [
+        "Mixella stores game data within the App's storage, protected by the security features of iOS and iPadOS.",
+        "No method of storage or transmission is completely secure. Please avoid including sensitive personal information in support messages."
+      ]
+    },
+    {
+      "title": "Children's privacy",
+      "paragraphs": [
+        "Mixella does not ask players to provide personal information and does not knowingly collect personal information from children through gameplay.",
+        "If you believe a child has sent us personal information through a support message or another communication, contact privacy@masterfabric.co so we can review and address the request."
+      ]
+    },
+    {
+      "title": "Permissions and notifications",
+      "paragraphs": [
+        "Mixella does not request access to your camera, photo library, microphone, contacts, calendar events, or location.",
+        "The App does not send push notifications or schedule local notifications."
+      ]
+    },
+    {
+      "title": "No accounts, no tracking, no ads",
+      "paragraphs": [
+        "Mixella:"
+      ],
+      "bullets": [
+        "Does not require registration or an account.",
+        "Does not track you across apps or websites.",
+        "Does not access advertising identifiers.",
+        "Does not display advertisements.",
+        "Does not integrate third-party analytics or crash reporting.",
+        "Does not offer in-app purchases."
+      ]
+    },
+    {
+      "title": "Changes to this policy",
+      "paragraphs": [
+        "We may update this Privacy Policy when the App's features or privacy practices change. The \"Last updated\" date identifies the latest revision. Material changes will be communicated through the App or our website, as appropriate.",
+        "This policy should be read together with the MasterFabric General Privacy Notice. If the notices differ regarding Mixella's specific data practices, this App-specific policy takes precedence."
+      ]
+    },
+    {
+      "title": "Contact us",
+      "paragraphs": [
+        "MasterFabric Information Technology Inc.",
+        "Privacy: privacy@masterfabric.co",
+        "App support: support@masterfabric.co",
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye."
+      ]
+    }
+  ],
+  "com.masterfabric.sailella": [
+    {
+      "title": "About this policy",
+      "paragraphs": [
+        "This Privacy Policy explains how MasterFabric Information Technology Inc. (\"MasterFabric\", \"we\", \"us\") handles information when you use Sailella (the \"App\").",
+        "Sailella can be played offline and does not require an account."
+      ]
+    },
+    {
+      "title": "Information we handle",
+      "paragraphs": [
+        "The current version of Sailella does not send gameplay data to MasterFabric servers. It stores the following information in the App's local storage on your device:"
+      ],
+      "bullets": [
+        "Game progress: In-game coin balance, best distance, ship upgrades and harbor upgrades.",
+        "Missions and rewards: Mission progress, daily and weekly objectives, daily voyage results and reward claim status.",
+        "Saved state: Records used to recover earned progress after an interrupted voyage, and whether you have completed the introduction.",
+        "Preferences: Sound, haptic feedback and steering sensitivity settings. The App's language follows your device's language settings."
+      ],
+      "closing": [
+        "If you email us, we receive your email address and any information or attachments you choose to include."
+      ]
+    },
+    {
+      "title": "How we use information",
+      "paragraphs": [
+        "Information stored on your device is used to save your progress, manage missions and rewards, retain upgrades and remember your preferences.",
+        "Information you provide through support is used to respond to your request, investigate reported problems and meet applicable legal obligations. We do not use support correspondence to build advertising profiles."
+      ]
+    },
+    {
+      "title": "Third-party services and backups",
+      "paragraphs": [
+        "The current version does not integrate third-party advertising, analytics, crash-reporting or cloud synchronization SDKs. Gameplay does not require a connection to an online service.",
+        "Apple distributes the App. Device or iCloud backups you enable may include a copy of the App's local data. These backups are governed by your Apple account settings and Apple's Privacy Policy. MasterFabric cannot access those backups.",
+        "If you visit the MasterFabric website, information associated with that visit is handled separately under our Website Privacy Policy."
+      ]
+    },
+    {
+      "title": "Sharing and disclosure",
+      "paragraphs": [
+        "We do not sell your personal information or share gameplay data for advertising. The App does not upload your game progress to our servers.",
+        "Support correspondence may be processed by authorized staff and email service providers as needed to handle your request. We may disclose information when legally required."
+      ]
+    },
+    {
+      "title": "Data retention and deletion",
+      "paragraphs": [
+        "Game saves and preferences remain in the App's local storage. To reset them, select Settings → Reset progress in the App and confirm. This returns game progress and App preferences to their default values.",
+        "Deleting the App removes its local data from your device. Using Offload App in iOS may preserve that data; choose Delete App to remove it.",
+        "Previously created device or iCloud backups may retain a separate copy. You can manage those backups through Apple's settings. MasterFabric does not hold a server-side copy of your game saves.",
+        "Support correspondence is retained only as long as needed to handle your request and satisfy applicable legal retention requirements."
+      ]
+    },
+    {
+      "title": "Your choices and rights",
+      "paragraphs": [
+        "Depending on applicable law, you may have rights to learn whether we process your personal information, request access, correct inaccurate information and request deletion. Rights to object, restrict processing, request portability or complain to a data protection authority may also apply.",
+        "To make a request, email privacy@masterfabric.co and include \"Sailella\" in the subject line. We respond within the time limits required by applicable law.",
+        "Because we cannot remotely access your local game saves, you must reset or delete those records on your device."
+      ]
+    },
+    {
+      "title": "Security",
+      "paragraphs": [
+        "Game data is stored in the App's storage area protected by iOS or iPadOS. Access to information you send through support is limited to authorized people who need it.",
+        "No method of storage or communication is completely secure. Please avoid including passwords, payment details or unnecessary sensitive personal information in support messages."
+      ]
+    },
+    {
+      "title": "Children's privacy",
+      "paragraphs": [
+        "Sailella does not ask children or other players to provide personal information to play. We do not knowingly collect children's personal information through gameplay.",
+        "A parent or guardian who believes a child has sent us personal information through support can contact us at the email address below and request its deletion."
+      ]
+    },
+    {
+      "title": "Permissions and notifications",
+      "paragraphs": [
+        "The current version does not request access to your camera, photo library, microphone, contacts or location. It does not send push notifications or schedule local notifications.",
+        "Haptic feedback uses the device's built-in capabilities and requires no additional permission."
+      ]
+    },
+    {
+      "title": "No accounts, no tracking, no ads",
+      "paragraphs": [
+        "Sailella does not require an account, show ads, use advertising identifiers or track you across other companies' apps or websites. It does not integrate analytics or third-party crash-reporting services.",
+        "In-game coins are earned through gameplay and spent on in-game upgrades and features. The current version offers no real-money in-app purchases or subscriptions."
+      ]
+    },
+    {
+      "title": "Changes to this policy",
+      "paragraphs": [
+        "We will update this policy if the App's features or information-handling practices change. Any future online services, advertising, analytics or real-money purchases will be described in an updated policy.",
+        "The date above identifies the latest revision. Material changes will be announced in the App or on this page."
+      ]
+    },
+    {
+      "title": "Contact us",
+      "paragraphs": [
+        "MasterFabric Information Technology Inc.",
+        "Email: privacy@masterfabric.co",
+        "Address: Hacı Bayram Mah. Mahmut Atalay Sk. L Blok No: 6 İç Kapı No: 227, Altındağ / Ankara, Türkiye.",
+        "See also the MasterFabric General Privacy Notice. If that notice and this policy differ regarding Sailella's specific data practices, this App-specific policy takes precedence."
       ]
     }
   ]
